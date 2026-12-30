@@ -48,3 +48,6 @@ security:
 gemini:
   apiKey: ${GEMINI_API_KEY}
   model: ${GEMINI_MODEL}
+
+stockfish:
+  path: ${STOCKFISH_PATH:${STOCKFISH_LOCAL_PATH}}
