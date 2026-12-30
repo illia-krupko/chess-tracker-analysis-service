@@ -29,5 +29,6 @@ COPY --from=builder /app/build/libs/*.jar app.jar
 ENV STOCKFISH_PATH=/usr/games/stockfish
 
 EXPOSE 8081
+EXPOSE 5005
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
